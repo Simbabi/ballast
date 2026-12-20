@@ -8,8 +8,8 @@
   },
   "packageManager": "pnpm@10.22.0",
   "scripts": {
-    "build": "node init && node initiate && turbo run build",
-    "dev": "node init && node initiate && turbo run dev",
+    "build": "node initiate && node initiate && turbo run build",
+    "dev": "node initiate && node initiate && turbo run dev",
     "test": "turbo run test",
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
